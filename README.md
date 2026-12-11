@@ -1,5 +1,7 @@
 # Temporal Loom
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 Temporal Loom is a live visual instrument for Windows, macOS, and Android. Search for photos and video clips, build a deck from local media or custom type, and drive morphs with a microphone, an audio file, or a video's soundtrack.
 
 [Download page](https://aveycole.github.io/Temporal-Loom/) · [Release 1.26](https://github.com/AveyCole/Temporal-Loom/releases/tag/v1.26) · [User manual](https://github.com/AveyCole/Temporal-Loom/releases/download/v1.26/Temporal-Loom-1.26-User-Manual.pdf)
@@ -38,3 +40,12 @@ The Windows ZIP includes component notices in its `Legal` folder and an FFmpeg b
 
 - [Princeton WordNet 3.0](https://wordnet.princeton.edu/) supplies the vocabulary for Abstract search.
 - [Gyan FFmpeg Windows builds](https://www.gyan.dev/ffmpeg/builds/) are used for Windows MP4 export. [FFmpeg source for the bundled build](https://github.com/FFmpeg/FFmpeg/commit/946fcce07b).
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
